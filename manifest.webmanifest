@@ -1,0 +1,31 @@
+{
+ "name": "PrepEaze: GATE preparation for all 30 papers",
+ "short_name": "PrepEaze GATE",
+ "description": "Official GATE questions of 2022 to 2026 for all 30 papers with the official answers, full papers with the real timing and marking, and the complete Mechanical Engineering course.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f8fafc",
+ "theme_color": "#4f46e5",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
